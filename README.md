@@ -11,7 +11,7 @@ A two-week engineering study-abroad course looking at how culture shapes the way
 | Site | What I saw |
 |---|---|
 | **KEK** (High Energy Accelerator Research Organization), Tsukuba | The **Photon Factory** synchrotron light source, which uses a stored 2.5 GeV electron beam to make very bright X-rays for studying materials, molecules and biological samples. Also **Belle II** at the SuperKEKB electron–positron collider, which needs a huge detector, fast data acquisition and precision sensors. |
-| **JAXA** Tsukuba Space Center | H3, H-IIA and Epsilon launch vehicles, rover hardware, astronaut training, and the mission control rooms with their communication, power and sensor systems |
+| **JAXA** (Japan Aerospace Exploration Agency) | H3, H-IIA and Epsilon launch vehicles, rover hardware, astronaut training, and the mission control rooms with their communication, power and sensor systems |
 | **Mazda** museum and factory, Hiroshima | The rotary engine and a production line building about 1,000 cars a day |
 | **Hiroshima** Peace Memorial Museum | How the city was rebuilt, and what it means for engineers that technology can be used to destroy |
 
